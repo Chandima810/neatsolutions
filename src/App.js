@@ -262,12 +262,12 @@ export default function App() {
           </p>
           <div className="download-section">
             <a
-              href="https://drive.google.com/file/d/1aHtMRwxheK_nqfbN1hoJla1hQ1bIVaDr/view?usp=sharing"
+              href="https://heyzine.com/flip-book/d825664760.html "
               target="_blank"
               rel="noopener noreferrer"
               className="amazon-button"
             >
-              Download Workshop Summary in English
+              Read the details of the school program in English
             </a>
           </div>
           <div className="download-section">
